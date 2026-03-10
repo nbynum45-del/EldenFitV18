@@ -1,0 +1,21 @@
+{
+  "name": "EldenFit V18 Ultimate",
+  "short_name": "EldenFit V18",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b0906",
+  "theme_color": "#15110a",
+  "description": "Ultimate version with guided workout mode, smart progression, substitutions, recovery systems, town NPCs, weekly dungeon, themes, and stronger RPG progression.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
